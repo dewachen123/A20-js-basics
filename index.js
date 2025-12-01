@@ -1,0 +1,2 @@
+ctrl |Split
+ctrl |w
